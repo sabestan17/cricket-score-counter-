@@ -1,0 +1,252 @@
+/* Reset default browser styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Page background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2a0f, #1a3d1a);
+  font-family: 'Segoe UI', sans-serif;
+  color: #f5f0e8;
+}
+
+/* .hidden class — used by JS to show/hide things */
+.hidden {
+  display: none !important;
+}
+
+/* ---- HEADER ---- */
+header {
+  background: rgba(0, 0, 0, 0.5);
+  border-bottom: 2px solid #c0392b;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+header h1 {
+  font-size: 18px;
+  color: #f0c040;
+  letter-spacing: 2px;
+}
+
+/* ---- SCOREBOARD ---- */
+.scoreboard {
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(240, 192, 64, 0.3);
+  border-radius: 16px;
+  margin: 18px 14px 14px;
+  padding: 22px;
+  text-align: center;
+}
+
+.batting-label {
+  font-size: 11px;
+  color: #9ca3af;
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+}
+
+.score-display {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.runs {
+  font-size: 68px;
+  font-weight: 900;
+  color: #f0c040;
+  line-height: 1;
+}
+
+.slash {
+  font-size: 36px;
+  color: #555;
+}
+
+.wickets {
+  font-size: 40px;
+  color: #c0392b;
+  font-weight: 700;
+}
+
+.stats {
+  font-size: 16px;
+  color: #9ca3af;
+  margin-top: 8px;
+}
+
+.stats span {
+  color: #f5f0e8;
+}
+
+/* ---- CURRENT OVER ---- */
+.over-box {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 0 14px 14px;
+}
+
+.over-balls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-height: 36px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+/* Individual ball circles */
+.ball {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.ball-run     { background: #22c55e; }
+.ball-four    { background: #3b82f6; }
+.ball-six     { background: #8b5cf6; }
+.ball-wicket  { background: #ef4444; }
+.ball-extra   { background: #f59e0b; }
+.ball-bye     { background: #6b7280; }
+
+/* ---- EXTRAS ROW ---- */
+.extras-row {
+  display: flex;
+  gap: 8px;
+  margin: 0 14px 14px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.chip span {
+  color: #f5f0e8;
+  font-weight: 600;
+}
+
+/* ---- SECTION + LABEL ---- */
+.section {
+  margin: 0 14px 14px;
+}
+
+.label {
+  font-size: 11px;
+  color: #9ca3af;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+/* ---- GRIDS ---- */
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+/* ---- BUTTONS ---- */
+.btn {
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 13px 8px;
+  cursor: pointer;
+  border-width: 2px;
+  border-style: solid;
+  transition: transform 0.1s, opacity 0.15s;
+}
+
+.btn:hover  { opacity: 0.8; }
+.btn:active { transform: scale(0.96); }
+
+.btn.green  { background: #22c55e22; border-color: #22c55e; color: #22c55e; }
+.btn.blue   { background: #3b82f622; border-color: #3b82f6; color: #3b82f6; }
+.btn.purple { background: #8b5cf622; border-color: #8b5cf6; color: #8b5cf6; }
+.btn.amber  { background: #f59e0b22; border-color: #f59e0b; color: #f59e0b; }
+.btn.gray   { background: #6b728022; border-color: #6b7280; color: #6b7280; }
+.btn.red    { background: #ef444422; border-color: #ef4444; color: #ef4444; }
+
+/* ---- MODAL ---- */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal-box {
+  background: #1a3d1a;
+  border: 1px solid #c0392b;
+  border-radius: 16px;
+  padding: 28px;
+  text-align: center;
+  width: 280px;
+}
+
+.modal-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.modal-sub {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.modal-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: transparent;
+  color: #f5f0e8;
+}
+
+.modal-actions button:last-child {
+  background: #c0392b;
+  border-color: #c0392b;
+}
